@@ -1,7 +1,5 @@
 As everyone knows how important to have a website for your business success in today’s digital era. For many people, it’s impossible to build a website, if you haven’t technical knowledge or skills.  In this situation, you will either have to hire a developer or consult a development company to get the best website for your business.
-
-<img src="5 Things That Are Essential for Building a Website Present-Day" alt="Girl in a jacket" width="500" height="600">
-
+[5 Things That Are Essential for Building a Website Present-Day](https://www.pressreleasepower.com/assets/images/article/user_1609335317.png)
 Are you thinking to build a website for your business? It might be possible that you're unsure where to start, or looking for some tips and tricks to build your website. Nowadays, there are millions of websites available on the internet, so now the question arises here why people will visit your websites. You need to come up with some different unique ideas so that your website is to best from others. There are many things you should be aware of in order to get the best website. You can consult the best [website design and development company in London ](https://www.magnifywebdesign.co.uk/locations/web-design-london/)or wherever you live. 
 
 Here, we have compiled a list of things you should know before developing a website.
